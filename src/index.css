@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0B1E48;
+  --color-brand-silver: #E2E8F0;
+  --color-brand-accent: #38BDF8;
+
+  --font-cairo: 'Cairo', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+}
+
+/* Custom Utilities for Glassmorphism */
+@utility glass {
+  @apply backdrop-blur-md bg-white/30 border border-white/20 shadow-lg;
+}
+
+/* Base Styles */
+body {
+  @apply font-outfit bg-gray-50 text-gray-900 antialiased;
+}
+
+/* Arabic Support */
+[lang="ar"] {
+  @apply font-cairo;
+}
